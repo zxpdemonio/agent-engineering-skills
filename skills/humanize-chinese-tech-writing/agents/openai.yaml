@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文技术文档去 AI 味"
+  short_description: "把中文技术文档改得更自然、更像工程师写的"
+  default_prompt: "Use $humanize-chinese-tech-writing to polish this Chinese technical architecture document so it sounds natural and engineer-written."

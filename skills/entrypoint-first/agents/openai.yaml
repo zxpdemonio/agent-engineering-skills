@@ -1,0 +1,4 @@
+interface:
+  display_name: "Entrypoint First"
+  short_description: "动手前先找已有入口，复用或加参数，运行前自检环境和指纹"
+  default_prompt: "使用 $entrypoint-first 先定位这个仓库已有的入口脚本和配置契约，再决定复用、加参数还是新建。"

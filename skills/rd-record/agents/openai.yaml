@@ -1,0 +1,4 @@
+interface:
+  display_name: "RD Record"
+  short_description: "同一规范读写研发记录，便于复用当前结论并节省上下文"
+  default_prompt: "使用 $rd-record 按同一规范记录或读取这次研发的当前结论、设计和证据。"

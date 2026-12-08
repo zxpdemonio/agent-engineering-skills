@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Size Accounting"
+  short_description: "统计代码量并严格区分分支累计差异、功能增量和当前改动"
+  default_prompt: "使用 $code-size-accounting 核算指定范围的代码行数，明确基线、范围、口径和结果。"

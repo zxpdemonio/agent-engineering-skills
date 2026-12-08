@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Repro Strict"
+  short_description: "Require exact test-owner scripts, configs, and parameters for bug verification."
+  default_prompt: "Use this skill when reproducing or validating a bug. Run the test owner's existing scripts, controllers, configs, commands, case order, and parameters exactly before claiming a fix is verified."

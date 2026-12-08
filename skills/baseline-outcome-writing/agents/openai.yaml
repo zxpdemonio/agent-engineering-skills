@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baseline Outcome Writing"
+  short_description: "对外报告、PR 和评论只对照基线，不写试错与中间劣版本"
+  default_prompt: "使用 $baseline-outcome-writing 改写这份对外总结，只保留相对基线的实现和效果。"
